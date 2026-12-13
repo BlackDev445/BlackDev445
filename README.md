@@ -8,7 +8,7 @@
 <h3>💻 About Me</h3>
 
 - <img src="https://media.tenor.com/moqIfa7_MUMAAAAi/telegram-thinkingface.gif" width="25">   Exploring new technologies and developing applications.
-- 🎓 &nbsp; Learning software development and database management.
+- <img src="https://media.tenor.com/Zb_1QeHyHBAAAAAi/hva-hogeschool-van-amsterdam.gif" width="25"> Learning software development and database management.
 - ☕ &nbsp; Java developer enthusiast.
 - 🗄️ &nbsp; Interested in SQL Server and database architecture.
 - 🚀 &nbsp; Always learning and building new projects.
