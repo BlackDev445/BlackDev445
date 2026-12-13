@@ -48,6 +48,9 @@
 <a href="https://w.app/heknq0">
   <img src="https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white">
 </a>
+<a href="https://t.me/BlackMask0_01">
+  <img src="https://img.shields.io/badge/Telegram-%232CA5E0.svg?style=for-the-badge&logo=telegram&logoColor=white">
+</a>
 </span>
 
 
