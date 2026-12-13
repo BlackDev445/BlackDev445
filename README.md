@@ -12,7 +12,7 @@
 - <img src="https://media.tenor.com/Uq_-tDUQlJkAAAAi/hot-beverage-joypixels.gif" width="25"> Java developer enthusiast.
 - <img src="https://media.tenor.com/OEAjabUzGKEAAAAm/microsoft-computer.webp" width="25"> Interested in SQL Server and database architecture.
 - <img src="https://media.tenor.com/fCn9bN9ki4gAAAAi/green-rocket.gif" width="25"> Always learning and building new projects.
-- 🖤 &nbsp; Balancing between algorithms and elegant code.
+- <img src="https://media.tenor.com/TzkbZ0Vs10YAAAAi/heart-black.gif" width="25"> Balancing between algorithms and elegant code.
 
 
 
