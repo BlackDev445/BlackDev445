@@ -1,9 +1,9 @@
  <h1 align="center">
   Ｈｉ, Ｉ'ｍ 𝐁𝐥𝐚𝐜𝐤𝐃𝐞𝐯
-  <img height="40" src="https://media.tenor.com/8w2TOtcVol8AAAAi/wuthering-waves-vagabond.gif" alt="Wuthering Waves">
+  <img height="40" src="https://media.tenor.com/stwEJrjgtwYAAAAi/wave-hi.gif" alt="Wuthering Waves">
 </h1>
 
-<img align="right" width="230" height="230" alt="Night Shift Work" src="https://media.tenor.com/2ITHaiXAjNcAAAAi/night-shift-work.gif" />
+<img align="right" width="230" height="230" alt="Night Shift Work" src="https://media.tenor.com/dJkJJ4hY_a0AAAAi/wolf-laptop.gif" />
 
 <h3>
   <img src="https://media.tenor.com/PiWTtp8xtu0AAAAi/work-glasses.gif" width="25" style="vertical-align: middle;">
@@ -52,5 +52,34 @@
   <img src="https://img.shields.io/badge/Telegram-%232CA5E0.svg?style=for-the-badge&logo=telegram&logoColor=white">
 </a>
 </span>
+
+
+
+<br>
+
+<h2 align="center">𝐓𝐡𝐚𝐧𝐤𝐬 𝐟𝐨𝐫 𝐯𝐢𝐬𝐢𝐭𝐢𝐧𝐠!</h2>
+
+<p align="center">
+  <i>Glad to have you here.</i>
+</p>
+
+<p align="center">
+  <img width="350" src="https://media.tenor.com/8w2TOtcVol8AAAAi/wuthering-waves-vagabond.gif">
+</p>
+
+<h3 align="center">
+  𝐒𝐞𝐞 𝐲𝐨𝐮 𝐢𝐧 𝐭𝐡𝐞 𝐧𝐞𝐱𝐭 𝐜𝐨𝐦𝐦𝐢𝐭.
+</h3>
+
+<p align="center">
+  Keep exploring. Keep creating. Keep growing.
+</p>
+
+<p align="center">
+  <b>✦ 𝐁𝐋𝐀𝐂𝐊𝐃𝐄𝐕 ✦</b>
+</p>
+
+<br>
+
 
 
