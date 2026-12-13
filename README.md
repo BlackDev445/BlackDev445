@@ -11,7 +11,7 @@
 - <img src="https://media.tenor.com/Zb_1QeHyHBAAAAAi/hva-hogeschool-van-amsterdam.gif" width="25"> Learning software development and database management.
 - <img src="https://media.tenor.com/Uq_-tDUQlJkAAAAi/hot-beverage-joypixels.gif" width="25"> Java developer enthusiast.
 - <img src="https://media.tenor.com/OEAjabUzGKEAAAAm/microsoft-computer.webp" width="25"> Interested in SQL Server and database architecture.
-- 🚀 &nbsp; Always learning and building new projects.
+- <img src="https://media.tenor.com/fCn9bN9ki4gAAAAi/green-rocket.gif" width="25"> Always learning and building new projects.
 - 🖤 &nbsp; Balancing between algorithms and elegant code.
 
 
