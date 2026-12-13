@@ -9,7 +9,7 @@
 
 - <img src="https://media.tenor.com/moqIfa7_MUMAAAAi/telegram-thinkingface.gif" width="25">   Exploring new technologies and developing applications.
 - <img src="https://media.tenor.com/Zb_1QeHyHBAAAAAi/hva-hogeschool-van-amsterdam.gif" width="25"> Learning software development and database management.
-- ☕ &nbsp; Java developer enthusiast.
+- <img src="https://media.tenor.com/Uq_-tDUQlJkAAAAi/hot-beverage-joypixels.gif" width="25"> Java developer enthusiast.
 - 🗄️ &nbsp; Interested in SQL Server and database architecture.
 - 🚀 &nbsp; Always learning and building new projects.
 - 🖤 &nbsp; Balancing between algorithms and elegant code.
