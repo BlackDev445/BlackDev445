@@ -3,7 +3,7 @@
   <img height="40" src="https://media.tenor.com/8w2TOtcVol8AAAAi/wuthering-waves-vagabond.gif" alt="Wuthering Waves">
 </h1>
 
- <img align="right" width="230" height="230" alt="BlackDev GIF" src="https://media.tenor.com/8w2TOtcVol8AAAAi/wuthering-waves-vagabond.gif" />
+ <img align="right" width="230" height="230" alt="Night Shift Work" src="https://media.tenor.com/2ITHaiXAjNcAAAAi/night-shift-work.gif" />
 
 <h3>💻 About Me</h3>
 
@@ -13,5 +13,4 @@
 - 🗄️ &nbsp; Interested in SQL Server and database architecture.
 - 🚀 &nbsp; Always learning and building new projects.
 - 🖤 &nbsp; Balancing between algorithms and elegant code.
-
 
