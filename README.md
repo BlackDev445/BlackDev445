@@ -7,7 +7,7 @@
 
 <h3>💻 About Me</h3>
 
-- <img src="[https://media.tenor.com/2ITHaiXAjNcAAAAi/night-shift-work.gif](https://media.tenor.com/moqIfa7_MUMAAAAi/telegram-thinkingface.gif)" width="25"> &nbsp; Exploring new technologies and developing applications.
+- <img src="https://media.tenor.com/moqIfa7_MUMAAAAi/telegram-thinkingface.gif" width="25">   Exploring new technologies and developing applications.
 - 🎓 &nbsp; Learning software development and database management.
 - ☕ &nbsp; Java developer enthusiast.
 - 🗄️ &nbsp; Interested in SQL Server and database architecture.
